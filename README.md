@@ -20,6 +20,7 @@ Research reports and scouting work by **Trent Reimers**, built on MLB Statcast a
 | [Checking the Booth](Research/Checking%20the%20Booth.pdf) | Oct 2026 | John Smoltz's World Series Game 3 commentary, tested claim by claim against Statcast and Retrosheet. |
 | [The Extension Bonus](Research/The%20Extension%20Bonus.pdf) | Oct 2026 | Do big extenders earn more called strikes than their perceived-velocity boost explains? On four-seamers, yes, with no extra bonus at the top. |
 | [Rest Is Not Armor](Research/Rest%20Is%20Not%20Armor.pdf) | Oct 2026 | A hypothetical 2027 Dodgers rotation with Yamamoto every sixth day: does extra rest protect arms, and what does each plan cost over simulated seasons? |
+| [Selection Sunday](Research/Selection%20Sunday.pdf) | Nov 2026 | MLB's 2026 season ranked the way the AP poll, the CFP committee and the NCAA baseball committee would, with each room's biases measured from real rankings first. |
 
 ---
 
