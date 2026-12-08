@@ -23,6 +23,7 @@ Research reports and scouting work by **Trent Reimers**, built on MLB Statcast a
 | [Selection Sunday](Research/Selection%20Sunday.pdf) | Nov 2026 | MLB's 2026 season ranked the way the AP poll, the CFP committee and the NCAA baseball committee would, with each room's biases measured from real rankings first. |
 | [Spending to the Line](Research/Spending%20to%20the%20Line.pdf) | Dec 2026 | Payroll as a share of each league's cap or tax line vs. winning in MLB, the NBA, the NHL and the NFL, 2014–26: what spending buys in wins, in playoff odds, and once a team is in. |
 | [The Company a Sinker Keeps](Research/The%20Company%20a%20Sinker%20Keeps.pdf) | Dec 2026 | Do sinkers get more ground balls when the pitcher also throws a four-seamer? Shape, location, usage, cutters and breakers, MLB 2021–26. |
+| [Grading the June Drafts](Research/Grading%20the%20June%20Drafts.pdf) | Dec 2026 | Every domestic draft class 2005–26 valued to the club that drafted it: the pick curve, the best classes, and whether drafting skill repeats by club, executive or scouting director. |
 
 ---
 
